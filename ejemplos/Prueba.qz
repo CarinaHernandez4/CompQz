@@ -1,0 +1,7 @@
+// comentario de prueba
+entero edad = 27
+numero pi = 3.14
+log activo = verdadero
+log inactivo = falso
+texto mensaje = "Hola"
+consola.mostrar(mensaje)
